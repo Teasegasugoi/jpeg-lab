@@ -1,0 +1,10 @@
+[project]
+name = "jpeg-lab"
+version = "0.1.0"
+description = "Local JPEG resize and file size tuning tool"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "flask>=3.1.3",
+    "pillow>=12.1.1",
+]
